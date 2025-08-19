@@ -1,0 +1,10 @@
+public class samplename
+{
+    public static void main(String[] args) 
+    {
+        //Declare a variable to hold the name
+        String name= "Poojitha";
+        // Print the name to the console
+        Systm.out.println("Hello, My name is" + name);
+    }
+}
