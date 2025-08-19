@@ -5,6 +5,6 @@ public class samplename
         //Declare a variable to hold the name
         String name= "Poojitha";
         // Print the name to the console
-        Systm.out.println("Hello, My name is" + name);
+        System.out.println("Hello, My name is" + name);
     }
 }
